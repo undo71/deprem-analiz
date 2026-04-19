@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_83b3f70da5be049b290b81e53d3a71d4 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_83b3f70da5be049b290b81e53d3a71d4" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_83b3f70da5be049b290b81e53d3a71d4 = L.map(
+                "map_83b3f70da5be049b290b81e53d3a71d4",
+                {
+                    center: [39.0, 35.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_23f6db5897d9f353a911b3144e448ac6 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_23f6db5897d9f353a911b3144e448ac6.addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+            var circle_marker_e7e97a40ab1b478d492894c16a34de7a = L.circleMarker(
+                [40.77, 29.94],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 22.799999999999997, "stroke": true, "weight": 3}
+            ).addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+        var popup_9b59dc16b2a08af23c22dc0d7e688788 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5d0f165dcc534d284c0dfb3594e8fc24 = $(`<div id="html_5d0f165dcc534d284c0dfb3594e8fc24" style="width: 100.0%; height: 100.0%;">Kocaeli 1999 Büyüklük: 7.6 Can Kaybı: 17480</div>`)[0];
+                popup_9b59dc16b2a08af23c22dc0d7e688788.setContent(html_5d0f165dcc534d284c0dfb3594e8fc24);
+            
+        
+
+        circle_marker_e7e97a40ab1b478d492894c16a34de7a.bindPopup(popup_9b59dc16b2a08af23c22dc0d7e688788)
+        ;
+
+        
+    
+    
+            var circle_marker_79ee9c66f8085d4c49377e40f9ead09a = L.circleMarker(
+                [38.75, 30.54],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 19.5, "stroke": true, "weight": 3}
+            ).addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+        var popup_0535eac468a0bc3629af3032e59fb062 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d2a9f2c262e74b8256b5a0e4d9a88b8f = $(`<div id="html_d2a9f2c262e74b8256b5a0e4d9a88b8f" style="width: 100.0%; height: 100.0%;">Afyon 2002 Büyüklük: 6.5 Can Kaybı: 44</div>`)[0];
+                popup_0535eac468a0bc3629af3032e59fb062.setContent(html_d2a9f2c262e74b8256b5a0e4d9a88b8f);
+            
+        
+
+        circle_marker_79ee9c66f8085d4c49377e40f9ead09a.bindPopup(popup_0535eac468a0bc3629af3032e59fb062)
+        ;
+
+        
+    
+    
+            var circle_marker_9752ee30deae527467b024a599ebc56f = L.circleMarker(
+                [38.88, 40.5],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 19.200000000000003, "stroke": true, "weight": 3}
+            ).addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+        var popup_da2541c476e70e96b070d9a1a2a736c1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_92c3035968c721ee19152932e544399d = $(`<div id="html_92c3035968c721ee19152932e544399d" style="width: 100.0%; height: 100.0%;">Bingöl 2003 Büyüklük: 6.4 Can Kaybı: 177</div>`)[0];
+                popup_da2541c476e70e96b070d9a1a2a736c1.setContent(html_92c3035968c721ee19152932e544399d);
+            
+        
+
+        circle_marker_9752ee30deae527467b024a599ebc56f.bindPopup(popup_da2541c476e70e96b070d9a1a2a736c1)
+        ;
+
+        
+    
+    
+            var circle_marker_deff2297b817690d98800a9c396d4180 = L.circleMarker(
+                [38.5, 43.38],
+                {"bubblingMouseEvents": true, "color": "orange", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "orange", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 21.6, "stroke": true, "weight": 3}
+            ).addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+        var popup_509768a46ace7b81dc83d040e87ca326 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c98bc49cab1a7acc5d1646970a94562 = $(`<div id="html_5c98bc49cab1a7acc5d1646970a94562" style="width: 100.0%; height: 100.0%;">Van 2011 Büyüklük: 7.2 Can Kaybı: 644</div>`)[0];
+                popup_509768a46ace7b81dc83d040e87ca326.setContent(html_5c98bc49cab1a7acc5d1646970a94562);
+            
+        
+
+        circle_marker_deff2297b817690d98800a9c396d4180.bindPopup(popup_509768a46ace7b81dc83d040e87ca326)
+        ;
+
+        
+    
+    
+            var circle_marker_b0a1e89af5f0b40b2b72b1fc2d0982aa = L.circleMarker(
+                [38.0, 27.0],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.700000000000003, "stroke": true, "weight": 3}
+            ).addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+        var popup_c3c89dd24d280840f3794b289fb1c885 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_bd7cdc842ca8cbebc44d65ba332e7b4d = $(`<div id="html_bd7cdc842ca8cbebc44d65ba332e7b4d" style="width: 100.0%; height: 100.0%;">Aegean 2014 Büyüklük: 6.9 Can Kaybı: 4</div>`)[0];
+                popup_c3c89dd24d280840f3794b289fb1c885.setContent(html_bd7cdc842ca8cbebc44d65ba332e7b4d);
+            
+        
+
+        circle_marker_b0a1e89af5f0b40b2b72b1fc2d0982aa.bindPopup(popup_c3c89dd24d280840f3794b289fb1c885)
+        ;
+
+        
+    
+    
+            var circle_marker_031eecdf1a2f0a415a3e838ce3ff330e = L.circleMarker(
+                [37.03, 27.43],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 19.799999999999997, "stroke": true, "weight": 3}
+            ).addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+        var popup_dbb6e57b25c224159f2ed57e7dc662dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3e7b0c6808fa7e79672195a235fbfe42 = $(`<div id="html_3e7b0c6808fa7e79672195a235fbfe42" style="width: 100.0%; height: 100.0%;">Bodrum 2017 Büyüklük: 6.6 Can Kaybı: 2</div>`)[0];
+                popup_dbb6e57b25c224159f2ed57e7dc662dd.setContent(html_3e7b0c6808fa7e79672195a235fbfe42);
+            
+        
+
+        circle_marker_031eecdf1a2f0a415a3e838ce3ff330e.bindPopup(popup_dbb6e57b25c224159f2ed57e7dc662dd)
+        ;
+
+        
+    
+    
+            var circle_marker_c3b6ed321a11e61253dd454dbbdcbb34 = L.circleMarker(
+                [38.42, 27.14],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 17.4, "stroke": true, "weight": 3}
+            ).addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+        var popup_84d6e41585501b1523fa4095261473b7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_205b7b7a0acf52006c583d68bd058942 = $(`<div id="html_205b7b7a0acf52006c583d68bd058942" style="width: 100.0%; height: 100.0%;">İzmir 2019 Büyüklük: 5.8 Can Kaybı: 2</div>`)[0];
+                popup_84d6e41585501b1523fa4095261473b7.setContent(html_205b7b7a0acf52006c583d68bd058942);
+            
+        
+
+        circle_marker_c3b6ed321a11e61253dd454dbbdcbb34.bindPopup(popup_84d6e41585501b1523fa4095261473b7)
+        ;
+
+        
+    
+    
+            var circle_marker_dd2389c63cc30f7e9e01a4cb956f3a8b = L.circleMarker(
+                [38.42, 27.14],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 20.700000000000003, "stroke": true, "weight": 3}
+            ).addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+        var popup_13d8822cbacc5a07f13e880d28545fc9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0efc587a182a4f0b077ece4c2fc16e46 = $(`<div id="html_0efc587a182a4f0b077ece4c2fc16e46" style="width: 100.0%; height: 100.0%;">İzmir 2020 Büyüklük: 6.9 Can Kaybı: 116</div>`)[0];
+                popup_13d8822cbacc5a07f13e880d28545fc9.setContent(html_0efc587a182a4f0b077ece4c2fc16e46);
+            
+        
+
+        circle_marker_dd2389c63cc30f7e9e01a4cb956f3a8b.bindPopup(popup_13d8822cbacc5a07f13e880d28545fc9)
+        ;
+
+        
+    
+    
+            var circle_marker_575d291631f936f163c2616fd07eb1c9 = L.circleMarker(
+                [40.84, 31.16],
+                {"bubblingMouseEvents": true, "color": "blue", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "blue", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 18.0, "stroke": true, "weight": 3}
+            ).addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+        var popup_8e055a76da91de2eeb12e06caed72b8f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d088158e2e4e774d13b322a090d074a9 = $(`<div id="html_d088158e2e4e774d13b322a090d074a9" style="width: 100.0%; height: 100.0%;">Düzce 2022 Büyüklük: 6.0 Can Kaybı: 0</div>`)[0];
+                popup_8e055a76da91de2eeb12e06caed72b8f.setContent(html_d088158e2e4e774d13b322a090d074a9);
+            
+        
+
+        circle_marker_575d291631f936f163c2616fd07eb1c9.bindPopup(popup_8e055a76da91de2eeb12e06caed72b8f)
+        ;
+
+        
+    
+    
+            var circle_marker_87411e51a7282dec3dcc6de98c4a0c83 = L.circleMarker(
+                [37.58, 36.94],
+                {"bubblingMouseEvents": true, "color": "red", "dashArray": null, "dashOffset": null, "fill": true, "fillColor": "red", "fillOpacity": 0.7, "fillRule": "evenodd", "lineCap": "round", "lineJoin": "round", "opacity": 1.0, "radius": 23.4, "stroke": true, "weight": 3}
+            ).addTo(map_83b3f70da5be049b290b81e53d3a71d4);
+        
+    
+        var popup_791e17d25aa6e2046a812a875a1b6f11 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8a90884d8cc718fd187cf2895feef6d = $(`<div id="html_e8a90884d8cc718fd187cf2895feef6d" style="width: 100.0%; height: 100.0%;">Kahramanmaraş 2023 Büyüklük: 7.8 Can Kaybı: 50000</div>`)[0];
+                popup_791e17d25aa6e2046a812a875a1b6f11.setContent(html_e8a90884d8cc718fd187cf2895feef6d);
+            
+        
+
+        circle_marker_87411e51a7282dec3dcc6de98c4a0c83.bindPopup(popup_791e17d25aa6e2046a812a875a1b6f11)
+        ;
+
+        
+    
+</script>
+</html>
